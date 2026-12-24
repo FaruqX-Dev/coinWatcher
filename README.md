@@ -4,31 +4,55 @@
 [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com)
 [![Riverpod](https://img.shields.io/badge/Riverpod-45C3F0?style=for-the-badge&logo=dart&logoColor=white)](https://riverpod.dev)
 
-CoinWatcher is a clean, lightning-fast cryptocurrency tracker built to help investors monitor the market without the noise. As a solo developer project, it focuses on performance, local-first state management, and real-time data accuracy.
+A Flutter app for tracking cryptocurrency prices. Sign in, build a watchlist and get daily updates on the coins you care about.
+
 
 ## 🚀 Features
 
-- **Live Market Data**: Real-time tracking of 10,000+ coins via the CoinGecko API.
-- **Personal Watchlist**: Securely save favorite coins to your profile, synced across devices via Firebase Firestore.
-//- **Smart Push Notifications**: Receive alerts for significant 24h price percentage changes.
-- **Deep Insights**: Market cap rankings, total volume, and historical price stats.
-- **Secure Auth**: Seamless login/signup using Firebase Authentication.
+- **Live market data** from the CoinGecko API
+- **Personal watchlist** saved to your account with Cloud Firestore
+- **Daily notifications** on price changes for watchlisted coins
+- **Coin details** including market cap rank, total volume and price stats
+- **Email sign-up and login** with Firebase Authentication
 
 ## 🛠️ Tech Stack
 
-- **Framework**: Flutter (Dart)
-- **State Management**: Riverpod (for reactive UI and predictable state)
-- **Backend**: Firebase (Auth & Firestore)
-- **API**: [CoinGecko API](https://www.coingecko.com/en/api)
-//- **Notifications**: Flutter_Local_Notification(pub.dev)
+- **Framework:** Flutter (Dart)
+- **State management:** Riverpod
+- **Backend:** Firebase Authentication and Cloud Firestore
+- **API:** [CoinGecko](https://www.coingecko.com/en/api)
+- **Notifications:** [flutter_local_notifications](https://pub.dev/packages/flutter_local_notifications)
 
+## 📦 Getting Started
 
+You need the Flutter SDK and a Firebase project.
 
-## 📦 Installation & Setup
+1. Clone the repository:
 
-To run this project locally, follow these steps:
-
-1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/coin_watcher.git](https://github.com/your-username/coin_watcher.git)
-   cd coin_watcher
+   git clone https://github.com/FaruqX-Dev/coinWatcher.git
+   cd coinWatcher
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+3. Connect your own Firebase project, then enable Authentication and Cloud Firestore in the Firebase console:
+
+   ```bash
+   dart pub global activate flutterfire_cli
+   flutterfire configure
+   ```
+
+4. Run the app:
+
+   ```bash
+   flutter run
+   ```
+
+## 🧪 Platform Status
+
+Built with Android in mind. Not yet tested on iOS.
